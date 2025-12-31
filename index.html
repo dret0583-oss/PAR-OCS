@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Officer Candidate School | PAR</title>
+
+<style>
+:root{
+  --c1:#0f6b5e;
+  --c2:#11413b;
+  --c3:#052723;
+  --c4:#012900;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background: var(--c3);
+  color:white;
+}
+
+/* HEADER */
+.header{
+  position:relative;
+  background:url("https://i.ibb.co/d9XGP0B/image-161-2.png") center/cover no-repeat;
+  padding:20px;
+}
+
+.header-overlay{
+  background:rgba(5,39,35,0.85);
+  padding:20px;
+}
+
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo{
+  height:65px;
+}
+
+.title{
+  text-align:center;
+  font-size:26px;
+  font-weight:bold;
+}
+
+.menu-btn{
+  font-size:32px;
+  cursor:pointer;
+  user-select:none;
+}
+
+/* MENU OVERLAY */
+.menu{
+  position:fixed;
+  inset:0;
+  background:rgba(1,41,0,0.95);
+  display:none;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  z-index:999;
+}
+
+.menu button{
+  background:none;
+  border:none;
+  color:white;
+  font-size:26px;
+  margin:15px;
+  cursor:pointer;
+}
+
+.close-btn{
+  position:absolute;
+  top:20px;
+  right:25px;
+  font-size:40px;
+  cursor:pointer;
+}
+
+/* SLIDER */
+.slider{
+  max-width:900px;
+  margin:40px auto;
+  position:relative;
+}
+
+.slide{
+  display:none;
+  animation:fade 1s;
+}
+
+.slide img{
+  width:100%;
+  border:6px solid var(--c1);
+}
+
+@keyframes fade{
+  from{opacity:.3}
+  to{opacity:1}
+}
+
+/* BODY SECTION */
+.body-section{
+  background:url("https://i.ibb.co/HTrdgRpy/image-1.png") center/cover no-repeat;
+  padding:60px 20px;
+  text-align:center;
+}
+
+.body-logos img{
+  height:70px;
+  margin:10px;
+}
+
+.body-title{
+  font-size:26px;
+  font-weight:bold;
+  margin:20px 0;
+}
+
+.buttons{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  margin-top:25px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:14px 35px;
+  border:2px solid white;
+  border-radius:40px;
+  background:transparent;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btn:hover{
+  background:var(--c1);
+}
+
+/* PAR REGIMENTS */
+.regiments{
+  background:var(--c4);
+  padding:60px 20px;
+  text-align:center;
+}
+
+.regiments h2{
+  font-size:32px;
+  margin-bottom:30px;
+}
+
+.regiment-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+  gap:25px;
+  max-width:900px;
+  margin:auto;
+}
+
+.regiment img{
+  width:110px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.regiment img:hover{
+  transform:scale(1.1);
+}
+
+/* CONTENT PAGES */
+.page{
+  display:none;
+  padding:40px 20px;
+  text-align:center;
+}
+
+.page img{
+  max-width:90%;
+  margin-top:20px;
+}
+
+.page h2{
+  margin-bottom:15px;
+}
+
+/* DOCUMENT BUTTONS */
+.doc-buttons{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.doc-box{
+  background:var(--c1);
+  padding:25px 40px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+/* FOOTER SPACE */
+.spacer{height:40px;}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-overlay">
+    <div class="topbar">
+      <img class="logo" src="https://i.ibb.co/vx9gVXLm/RBLX-Mil-Sim-Logo-17-2.png">
+      <div class="title">OFFICER CANDIDATE SCHOOL<br>PHILIPPINE ARMY ROLEPLAY</div>
+      <img class="logo" src="https://i.ibb.co/fVHnzkFB/RBLX-Mil-Sim-Logo-22-1.png">
+      <div class="menu-btn" onclick="openMenu()">☰</div>
+    </div>
+  </div>
+</div>
+
+<!-- MENU -->
+<div class="menu" id="menu">
+  <div class="close-btn" onclick="closeMenu()">✕</div>
+  <button onclick="showHome()">HOME</button>
+  <button onclick="showChain()">CHAIN OF COMMAND</button>
+  <button onclick="showDocs()">DOCUMENTS</button>
+  <button onclick="showRegiments()">PAR REGIMENT</button>
+</div>
+
+<!-- SLIDER -->
+<div class="slider" id="home">
+  <div class="slide"><img src="https://i.ibb.co/pB3JJsqC/image-199.png"></div>
+  <div class="slide"><img src="https://i.ibb.co/p6LVf2rc/Roblox-Screen-Shot20251115-211444152.png"></div>
+  <div class="slide"><img src="https://i.ibb.co/d0xsz92K/Screenshot-2025-11-16-142353.png"></div>
+  <div class="slide"><img src="https://i.ibb.co/d9XGP0B/image-161-2.png"></div>
+</div>
+
+<!-- BODY -->
+<div class="body-section">
+  <div class="body-logos">
+    <img src="https://i.ibb.co/vx9gVXLm/RBLX-Mil-Sim-Logo-17-2.png">
+    <img src="https://i.ibb.co/fVHnzkFB/RBLX-Mil-Sim-Logo-22-1.png">
+  </div>
+
+  <div class="body-title">
+    OFFICER CANDIDATE SCHOOL<br>PHILIPPINE ARMY ROLEPLAY
+  </div>
+
+  <div class="buttons">
+    <button class="btn" onclick="window.open('https://discord.gg/pharmy','_blank')">PAR SERVER</button>
+    <button class="btn" onclick="window.open('https://www.roblox.com/games/135227206379162/Philippine-Army-Roleplay','_blank')">PAR GAME</button>
+  </div>
+</div>
+
+<!-- PAR REGIMENTS -->
+<div class="regiments" id="regiments">
+  <h2>PAR REGIMENTS</h2>
+  <div class="regiment-grid">
+    <div class="regiment" onclick="openInfo('DFA')"><img src="https://i.ibb.co/Gv4m3GNq/RBLX-Mil-Sim-Logo-21.png"></div>
+    <div class="regiment" onclick="openInfo('AMP')"><img src="https://i.ibb.co/pvTSqB3q/RBLX-Mil-Sim-Logo-19.png"></div>
+    <div class="regiment" onclick="openInfo('TRADOC')"><img src="https://i.ibb.co/jvwPgCvx/RBLX-Mil-Sim-Logo-14.png"></div>
+    <div class="regiment" onclick="openInfo('SFR-A')"><img src="https://i.ibb.co/jkmg0smb/RBLX-Mil-Sim-Logo-23.png"></div>
+    <div class="regiment" onclick="openInfo('SOCOMM')"><img src="https://i.ibb.co/bgSnG1vd/RBLX-Mil-Sim-Logo-16.png"></div>
+    <div class="regiment" onclick="openInfo('SRR')"><img src="https://i.ibb.co/3mYTxYsT/RBLX-Mil-Sim-Logo-25.png"></div>
+    <div class="regiment" onclick="openInfo('LRR')"><img src="https://i.ibb.co/ynnmf52d/RBLX-Mil-Sim-Logo-24.png"></div>
+  </div>
+</div>
+
+<!-- CHAIN OF COMMAND -->
+<div class="page" id="chain">
+  <h2>Chain of Command</h2>
+  <p>Here is the official Chain of Command of the Officer Candidate School. Please be guided. Thank you!</p>
+  <p>📰 | l32bronyy</p>
+  <img src="https://i.ibb.co/H9rnQ93/OCS-BATCH-003-20251201-204627-0000.png">
+</div>
+
+<!-- DOCUMENTS -->
+<div class="page" id="docs">
+  <h2>Documents</h2>
+  <div class="doc-buttons">
+    <div class="doc-box">OCS HANDBOOK</div>
+    <div class="doc-box" onclick="window.open('https://docs.google.com/presentation/d/1MilZ8is_xFBj_ZHdcio2PcFyXk8xNDCPyZB0IwvdO_c/edit','_blank')">
+      OCS UNIFORM REGULATION
+    </div>
+  </div>
+</div>
+
+<!-- REGIMENT INFO -->
+<div class="page" id="info"></div>
+
+<script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides(){
+  let slides = document.getElementsByClassName("slide");
+  for(let i=0;i<slides.length;i++) slides[i].style.display="none";
+  slideIndex++;
+  if(slideIndex > slides.length){slideIndex=1}
+  slides[slideIndex-1].style.display="block";
+  setTimeout(showSlides,5000);
+}
+
+function openMenu(){
+  document.getElementById("menu").style.display="flex";
+}
+function closeMenu(){
+  document.getElementById("menu").style.display="none";
+}
+
+function hideAll(){
+  document.getElementById("home").style.display="none";
+  document.getElementById("chain").style.display="none";
+  document.getElementById("docs").style.display="none";
+  document.getElementById("regiments").style.display="none";
+  document.getElementById("info").style.display="none";
+}
+
+function showHome(){
+  closeMenu();
+  hideAll();
+  document.getElementById("home").style.display="block";
+  document.querySelector(".body-section").style.display="block";
+  document.getElementById("regiments").style.display="block";
+}
+
+function showChain(){
+  closeMenu();
+  hideAll();
+  document.getElementById("chain").style.display="block";
+}
+
+function showDocs(){
+  closeMenu();
+  hideAll();
+  document.getElementById("docs").style.display="block";
+}
+
+function showRegiments(){
+  closeMenu();
+  hideAll();
+  document.getElementById("regiments").style.display="block";
+}
+
+function openInfo(name){
+  hideAll();
+  const info = document.getElementById("info");
+
+  const data = {
+    "DFA":"Department of Foreign Affairs – Handles diplomacy, coordination, and external relations in the roleplay setting.",
+    "TRADOC":"Training and Doctrine Command – Responsible for training systems, doctrine, and development of personnel.",
+    "AMP":"Apolinario Mabini Police – Maintains discipline, order, and internal security within the roleplay.",
+    "SRR":"Scout Ranger Regiment – Special light infantry unit focused on reconnaissance and tactical missions.",
+    "SOCOMM":"Special Operations Command – Oversees elite and special mission units.",
+    "LRR":"Light Reaction Regiment – Rapid-response unit for high-risk operations.",
+    "SFR-A":"Special Forces Regiment-A – Conducts advanced operations and leadership-based missions."
+  };
+
+  info.innerHTML = `<h2>${name}</h2><p>${data[name]}</p>`;
+  info.style.display="block";
+}
+</script>
+
+</body>
+</html>
